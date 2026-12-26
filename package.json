@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "watch": "webpack --watch",
-    "build": "webpack",
-    "start": "webpack serve --open"
+    "watch": "NODE_OPTIONS=--openssl-legacy-provider webpack --watch",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider webpack",
+    "start": "NODE_OPTIONS=--openssl-legacy-provider webpack serve --open"
   },
   "repository": {
     "type": "git",
