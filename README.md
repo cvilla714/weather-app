@@ -5,8 +5,8 @@
 > The idea of the project was to build a weather app using an API, the
 > user will submit the city name in the input form and will get back
 > information such as the English city name, forecast, temperature.
-> The temperature is provided in Celcius and with a toggle button 
-> can switch to Farenheight. 
+> The temperature is provided in Celsius and with a toggle button 
+> can switch to Fahrenheit. 
 > Also the main card will change between day and night depending on the information from the API.
 
 ![screenshot](./app_screenshot.png)
@@ -20,7 +20,7 @@
 
 ## Live Demo
 
-[Live Demo Link](https://rawcdn.githack.com/cvilla714/weather-app/e69d6a5a8edc54b6dcffc98761f872ad1898e26f/dist/index.html)
+[Live Demo Link](https://cvilla714.github.io/weather-app/dist/)
 
 ## Getting Started
 
@@ -36,8 +36,6 @@
 **Now to clone it to your local machine please open your terminal and paste this code `git clone git@github.com:cvilla714/weather-app.git`**
 
 **Then you can go into the directory by typig `cd weather-app`**
-
-**Next you need to access the brach by typing `git checkout weather`**
 
 **Finally just type this command `npm install` this will install all of the depnedecies for the project**
 
